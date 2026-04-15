@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\AR_Labs\\ARLab07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8675B13-0717-B31E-1F28-1182E4AD1736}|Assembly-CSharp.csproj|f:\\ar_labs\\arlab07\\assets\\scripts\\depthsupportchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8675B13-0717-B31E-1F28-1182E4AD1736}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\depthsupportchecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8675B13-0717-B31E-1F28-1182E4AD1736}|Assembly-CSharp.csproj|F:\\AR_Labs\\ARLab07\\assets\\shadowonly.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{C8675B13-0717-B31E-1F28-1182E4AD1736}|Assembly-CSharp.csproj|solutionrelative:assets\\shadowonly.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8675B13-0717-B31E-1F28-1182E4AD1736}|Assembly-CSharp.csproj|F:\\AR_Labs\\ARLab07\\assets\\scripts\\lightestimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8675B13-0717-B31E-1F28-1182E4AD1736}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\lightestimation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepthSupportChecker.cs",
+              "DocumentMoniker": "F:\\AR_Labs\\ARLab07\\Assets\\Scripts\\DepthSupportChecker.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DepthSupportChecker.cs",
+              "ToolTip": "F:\\AR_Labs\\ARLab07\\Assets\\Scripts\\DepthSupportChecker.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DepthSupportChecker.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAIwB4AAABgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T19:26:18.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShadowOnly.shader",
+              "DocumentMoniker": "F:\\AR_Labs\\ARLab07\\Assets\\ShadowOnly.shader",
+              "RelativeDocumentMoniker": "Assets\\ShadowOnly.shader",
+              "ToolTip": "F:\\AR_Labs\\ARLab07\\Assets\\ShadowOnly.shader",
+              "RelativeToolTip": "Assets\\ShadowOnly.shader",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-04-15T18:59:27.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LightEstimation.cs",
+              "DocumentMoniker": "F:\\AR_Labs\\ARLab07\\Assets\\Scripts\\LightEstimation.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LightEstimation.cs",
+              "ToolTip": "F:\\AR_Labs\\ARLab07\\Assets\\Scripts\\LightEstimation.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LightEstimation.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAIwGMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T13:08:12.214Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
